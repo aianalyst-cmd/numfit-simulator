@@ -34,6 +34,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: siteConfig.url,
   },
+  verification: {
+    google:"BK7Ef0Z3XVT-M5sfxz6aATtjRGcbDgdBgu8OlkoRenw",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
