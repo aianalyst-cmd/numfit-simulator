@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "FitCalc",
-  url: "https://fit.b-effect-app.com",
+  url: "https://fit-simulator.b-effect-app.com",
   description:
     "体組成・目標体重から1日の摂取カロリーとPFCバランスをシミュレートできる無料ツール集。BMR・TDEE計算に基づき、減量・増量の週間ペースを可視化します。",
   locale: "ja_JP",

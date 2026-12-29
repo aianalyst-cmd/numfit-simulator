@@ -1,7 +1,8 @@
 import type { MetadataRoute } from "next";
 import { cacheLife } from "next/cache";
+import { siteConfig } from "@/config/site";
 
-const baseUrl = "https://fit-simulator.b-effect-app.com";
+const baseUrl = siteConfig.url;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   "use cache";
